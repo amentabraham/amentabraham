@@ -271,9 +271,9 @@ A language learning application designed to support students with learning activ
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=amentabraham07-blip&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=amentabraham&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=amentabraham07-blip&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=amentabraham&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -281,7 +281,7 @@ A language learning application designed to support students with learning activ
 
 <div align="center">
 
-<img width="65%" src="https://streak-stats.demolab.com?user=amentabraham07-blip&theme=tokyonight&hide_border=true" />
+<img width="65%" src="https://streak-stats.demolab.com?user=amentabraham&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -289,7 +289,7 @@ A language learning application designed to support students with learning activ
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amentabraham07-blip&bg_color=10172A&color=42E8D5&line=7655C9&point=FFFFFF&area=true&hide_border=true" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amentabraham&bg_color=10172A&color=42E8D5&line=7655C9&point=FFFFFF&area=true&hide_border=true" />
 
 </div>
 
