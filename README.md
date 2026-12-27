@@ -238,11 +238,6 @@ A language learning application designed to support students with learning activ
 
 **Technologies:** Python · Django · HTML · CSS · JavaScript · SQLite
 
-**Key Modules**
-- Student Exam History
-- Student Feedback
-- Learning Activities
-
 <p align="center">
   <a href="https://github.com/amentabraham/LanguageApp" target="_blank">
     <img src="https://img.shields.io/badge/View_Project-087E8B?style=for-the-badge&logo=github&logoColor=white"/>
@@ -279,8 +274,6 @@ A language learning application designed to support students with learning activ
 
 </div>
 
----
-
 ## Contribution Snake
 
 <div align="center">
@@ -288,8 +281,6 @@ A language learning application designed to support students with learning activ
 <img src="https://raw.githubusercontent.com/amentabraham07-blip/amentabraham07-blip/output/github-contribution-grid-snake.svg" width="100%" />
 
 </div>
-
----
 
 ## Connect With Me
 
