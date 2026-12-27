@@ -167,17 +167,11 @@ Developing technical knowledge through academic learning and practical projects.
 <img src="https://img.shields.io/badge/Canva-10172A?style=for-the-badge&logo=canva&logoColor=42E8D5" title="Canva" />
 
 </div>
----
 
 ## Featured Projects
 
-
-
-<h2 align="center">Featured Projects</h2>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=1000&color=42E8D5&center=true&vCenter=true&width=450&lines=My+Development+Projects;Ideas+Into+Applications;Learning+Through+Building"
-  alt="Projects Animation"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=1000&color=42E8D5&center=true&vCenter=true&width=450&lines=My+Development+Projects;Ideas+Into+Applications;Learning+Through+Building" alt="Projects Animation"/>
 </p>
 
 <table>
@@ -200,7 +194,7 @@ A Point of Sale application designed to support sales and business operations.
 - MySQL
 
 <p align="center">
-  <a href="https://github.com/amentabraham07-blip/POS">
+  <a href="https://github.com/amentabraham/POS" target="_blank">
     <img src="https://img.shields.io/badge/View_Project-087E8B?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
@@ -223,8 +217,8 @@ A web-based application for organizing and managing events.
 - CSS
 
 <p align="center">
-  <a href="https://github.com/amentabraham07-blip">
-    <img src="https://img.shields.io/badge/Explore_Repositories-7655C9?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://github.com/amentabraham/mywork" target="_blank">
+    <img src="https://img.shields.io/badge/View_Project-7655C9?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
@@ -250,7 +244,7 @@ A language learning application designed to support students with learning activ
 - Learning Activities
 
 <p align="center">
-  <a href="https://github.com/amentabraham07-blip">
+  <a href="https://github.com/amentabraham/LanguageApp" target="_blank">
     <img src="https://img.shields.io/badge/View_Project-087E8B?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
@@ -258,9 +252,6 @@ A language learning application designed to support students with learning activ
 </td>
 </tr>
 </table>
-
-
----
 
 ## GitHub Performance
 
