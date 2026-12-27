@@ -122,9 +122,6 @@ creating meaningful digital solutions, and continuously exploring emerging techn
 
 </div>
 
-
----
-
 ## Education & Learning
 
 <div align="center">
@@ -136,10 +133,6 @@ creating meaningful digital solutions, and continuously exploring emerging techn
 Developing technical knowledge through academic learning and practical projects.
 
 </div>
-
----
-
-## Technology & Tools
 
 ## Technology & Tools
 
