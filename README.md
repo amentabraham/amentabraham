@@ -143,32 +143,37 @@ Developing technical knowledge through academic learning and practical projects.
 
 ## Technology & Tools
 
+## Technology & Tools
+
 <div align="center">
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,python,php,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=c&theme=dark" title="C" />
+<img src="https://skillicons.dev/icons?i=python&theme=dark" title="Python" />
+<img src="https://skillicons.dev/icons?i=php&theme=dark" title="PHP" />
+<img src="https://skillicons.dev/icons?i=js&theme=dark" title="JavaScript" />
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark" />
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=php,django&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html&theme=dark" title="HTML5" />
+<img src="https://skillicons.dev/icons?i=css&theme=dark" title="CSS3" />
+<img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" title="Bootstrap" />
 
 ### Database
 
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" title="MySQL" />
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git&theme=dark" title="Git" />
+<img src="https://skillicons.dev/icons?i=github&theme=dark" title="GitHub" />
+<img src="https://skillicons.dev/icons?i=vscode&theme=dark" title="VS Code" />
 
 ### Design
 
-<img src="https://skillicons.dev/icons?i=figma&theme=dark" />
-<img src="https://img.shields.io/badge/Canva-10172A?style=for-the-badge&logo=canva&logoColor=42E8D5"/>
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" title="Figma" />
+<img src="https://img.shields.io/badge/Canva-10172A?style=for-the-badge&logo=canva&logoColor=42E8D5" title="Canva" />
 
 </div>
 ---
