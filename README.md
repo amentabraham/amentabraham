@@ -147,23 +147,23 @@ Developing technical knowledge through academic learning and practical projects.
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,php,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=c,python,php,js&theme=dark" />
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark" />
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=php,nodejs,django&theme=dark" />
+<img src="https://skillicons.dev/icons?i=php,django&theme=dark" />
 
-### Databases
+### Database
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,postgres&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 ### Design
 
@@ -171,7 +171,6 @@ Developing technical knowledge through academic learning and practical projects.
 <img src="https://img.shields.io/badge/Canva-10172A?style=for-the-badge&logo=canva&logoColor=42E8D5"/>
 
 </div>
-
 ---
 
 ## Featured Projects
