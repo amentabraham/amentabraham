@@ -9,9 +9,7 @@
 Building practical applications, exploring technologies, and growing through continuous learning.
 </p>
 
-<a href="https://github.com/amentabraham07-blip">
-<img src="https://img.shields.io/badge/GitHub-10172A?style=for-the-badge&logo=github&logoColor=42E8D5"/>
-</a>
+
 <a href="https://www.linkedin.com/in/amen-t-abraham-a00838351/">
 <img src="https://img.shields.io/badge/LinkedIn-10172A?style=for-the-badge&logo=linkedin&logoColor=42E8D5"/>
 </a>
